@@ -1,4 +1,4 @@
-@use "abstracts/variables";
+@use "abstracts/variables" as *;
 
 @use "layout/header";
 @use "layout/footer";
@@ -26,20 +26,11 @@ html {
 }
 
 body {
-  font-family: $font-body;
+  font-family: $font-baskervville;
   color: $color-black;
   background-color: $color-paper-white;
 }
 
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: $font-heading;
-}
 
 img {
   max-width: 100%;
@@ -54,3 +45,4 @@ a {
 ul {
   list-style: none;
 }
+
