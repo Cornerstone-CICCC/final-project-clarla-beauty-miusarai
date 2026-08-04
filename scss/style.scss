@@ -1,4 +1,4 @@
-@use "abstracts/variables";
+@use "abstracts/variables" as *;
 
 @use "layout/header";
 @use "layout/footer";
@@ -10,3 +10,39 @@
 @use "pages/beauty-tips";
 @use "pages/about";
 @use "pages/contact";
+
+
+/* ==========================
+  Global Styles
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-baskervville;
+  color: $color-black;
+  background-color: $color-paper-white;
+}
+
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+

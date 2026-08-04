@@ -4,7 +4,8 @@
   "description": "**Objective:**",
   "main": "index.js",
   "scripts": {
-     "sass": "sass --watch scss/style.scss css/style.css"
+     "sass": "sass --watch scss/style.scss css/style.css",
+     "test": "sass --watch scss/test.scss css/test.css"
   },
   "keywords": [],
   "author": "",

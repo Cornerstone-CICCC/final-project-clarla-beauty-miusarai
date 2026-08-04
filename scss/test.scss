@@ -1,0 +1,96 @@
+@use "abstracts/variables" as *;
+
+
+
+// test
+/* ==========================
+   Style Guide
+========================== */
+
+.style-guide {
+  padding: 50px;
+  font-family: $font-avenir;
+
+  h1 {
+    margin: 40px 0 20px;
+  }
+
+  hr {
+    margin: 60px 0;
+  }
+}
+
+.font-sample {
+  margin-bottom: 40px;
+
+  p {
+    margin-bottom: 10px;
+    color: $color-dark-grey;
+  }
+
+  h2 {
+    font-size: 48px;
+  }
+
+  &.heading h2 {
+    font-family: $font-baskervville;
+  }
+
+  &.body h2 {
+    font-family: $font-avenir;
+  }
+
+  &.signature h2 {
+    font-family: $font-whiteflower;
+  }
+}
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.color-card {
+  height: 140px;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: white;
+  font-weight: bold;
+
+  p {
+    margin-top: 6px;
+    font-weight: normal;
+  }
+}
+
+.black { background: $color-black; }
+
+.dark-brown { background: $color-dark-brown; }
+
+.pink { background: $color-pink; color: $color-black; }
+
+.light-pink { background: $color-light-pink; color: $color-black; }
+
+.pale-white {
+  background: $color-pale-white;
+  color: $color-black;
+  border: 1px solid #ddd;
+}
+
+.paper-white {
+  background: $color-paper-white;
+  color: $color-black;
+  border: 1px solid #ddd;
+}
+
+.mid-grey { background: $color-mid-grey; }
+
+.dark-grey { background: $color-dark-grey; }
+
+.dark-pink { background: $color-dark-pink; }
+
+.brown { background: $color-brown; }
