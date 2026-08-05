@@ -1,3 +1,27 @@
+.header {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 150%;
+  padding: 30px;
+  color: #725A58;
+}
+
+.header__container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.header__menu {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.header__menu a:hover {
+  border-bottom: 1.5px solid #725A58;
+}
+
 .services-page {
   margin: 0;
   color: #725a58;
@@ -861,7 +885,7 @@ html {
 body {
   font-family: "Baskervville", serif;
   color: #191919;
-  background-color: #FBFAFA;
+  background-color: #F8F6F4;
 }
 
 img {
@@ -876,6 +900,14 @@ a {
 
 ul {
   list-style: none;
+}
+
+.color-dark-pink {
+  color: #B99692;
+}
+
+.color-pink {
+  color: #E3B6B1;
 }
 
 /*# sourceMappingURL=style.css.map */

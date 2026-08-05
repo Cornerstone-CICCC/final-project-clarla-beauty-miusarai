@@ -1,0 +1,25 @@
+@use "../abstracts/variables" as *;
+
+.header{
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 150%;
+  padding: 30px;
+  color: $color-dark-brown;
+}
+
+.header__container{
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
+    align-items:center;
+}
+.header__menu{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.header__menu a:hover{
+  // text-decoration: underline;
+  border-bottom: 1.5px solid $color-dark-brown;
+}
