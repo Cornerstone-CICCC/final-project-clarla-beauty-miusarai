@@ -28,7 +28,7 @@ html {
 body {
   font-family: $font-baskervville;
   color: $color-black;
-  background-color: $color-paper-white;
+  background-color: $color-pale-white;
 }
 
 
@@ -46,3 +46,9 @@ ul {
   list-style: none;
 }
 
+.color-dark-pink{
+  color: $color-dark-pink;
+}
+.color-pink{
+  color: $color-pink;
+}
