@@ -1,3 +1,4 @@
+@charset "UTF-8";
 .services-page {
   margin: 0;
   color: #725a58;
@@ -1046,6 +1047,266 @@
   }
   .about-page .about-brands__brand--charlotte {
     font-size: 13px;
+  }
+}
+.contact-page {
+  margin: 0;
+  color: #191919;
+  background-color: #f8f6f4;
+  font-family: "Avenir Next", Avenir, sans-serif;
+}
+.contact-page * {
+  box-sizing: border-box;
+}
+.contact-page .contact-hero {
+  min-height: 430px;
+  padding: 60px 20px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.contact-page .contact-hero__title {
+  margin: 0;
+  color: #725a58;
+  font-family: "Baskervville", serif;
+  font-size: 80px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+}
+.contact-page .contact-hero__line {
+  width: 200px;
+  height: 1px;
+  margin: 32px 0 24px;
+  background-color: #e3b6b1;
+}
+.contact-page .contact-hero__description {
+  max-width: 475px;
+  margin: 0 0 38px;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+.contact-page .contact-hero__links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+.contact-page .contact-hero__links a {
+  color: #725a58;
+  font-size: 14px;
+  text-decoration: none;
+}
+.contact-page .contact-hero__links a:hover {
+  text-decoration: underline;
+}
+.contact-page .contact-form-section {
+  padding: 0 24px 90px;
+  background-color: #f8f6f4;
+}
+.contact-page .contact-form {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 50px 80px 60px;
+  background-color: #fae9e7;
+}
+.contact-page .contact-form__tabs {
+  margin-bottom: 55px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.contact-page .contact-form__tab {
+  padding: 0 20px 18px;
+  border: 0;
+  border-bottom: 1px solid #b99692;
+  color: #b99692;
+  background-color: transparent;
+  font-family: "Baskervville", serif;
+  font-size: 30px;
+  cursor: pointer;
+}
+.contact-page .contact-form__tab--active {
+  color: #5e4a49;
+  border-bottom-color: #5e4a49;
+}
+.contact-page .contact-form__group {
+  margin: 0 0 42px;
+}
+.contact-page .contact-form__heading {
+  display: block;
+  margin: 0 0 14px;
+  color: #5e4a49;
+  font-family: "Baskervville", serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+.contact-page .contact-form__help {
+  margin: -5px 0 13px;
+  color: #5e4a49;
+  font-size: 14px;
+}
+.contact-page .contact-form__options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.contact-page .contact-form__input, .contact-page .contact-form__textarea {
+  width: 100%;
+  border: 1px solid #d8c2bf;
+  border-radius: 0;
+  color: #191919;
+  background-color: #fbfafa;
+  font: inherit;
+  outline: none;
+}
+.contact-page .contact-form__input:focus, .contact-page .contact-form__textarea:focus {
+  border-color: #725a58;
+}
+.contact-page .contact-form__input {
+  min-height: 51px;
+  padding: 12px 16px;
+}
+.contact-page .contact-form__textarea {
+  min-height: 180px;
+  padding: 14px 16px;
+  resize: vertical;
+}
+.contact-page .contact-form__checkbox, .contact-page .contact-form__radio {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #5e4a49;
+  font-size: 14px;
+  cursor: pointer;
+}
+.contact-page .contact-form__checkbox input, .contact-page .contact-form__radio input {
+  accent-color: #b99692;
+}
+.contact-page .contact-form__contact-method {
+  padding: 0;
+  border: 0;
+}
+.contact-page .contact-form__contact-method .contact-form__input {
+  margin: 14px 0 6px;
+}
+.contact-page .contact-form__submit {
+  min-width: 160px;
+  padding: 19px 32px;
+  display: block;
+  margin: 10px auto 0;
+  border: 1px solid #b99692;
+  color: #725a58;
+  background-color: transparent;
+  font-family: "Baskervville", serif;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+.contact-page .contact-form__submit:hover {
+  color: #f8f6f4;
+  background-color: #725a58;
+}
+.contact-page .contact-form__feedback {
+  min-height: 24px;
+  margin: 20px 0 0;
+  color: #725a58;
+  text-align: center;
+}
+.contact-page .contact-option {
+  position: relative;
+  min-height: 55px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  background-color: #fbfafa;
+  color: #5e4a49;
+  font-size: 14px;
+  cursor: pointer;
+}
+.contact-page .contact-option input {
+  position: absolute;
+  opacity: 0;
+}
+.contact-page .contact-option:has(input:checked) {
+  outline: 1px solid #b99692;
+}
+.contact-page .contact-option:has(input:checked)::after {
+  content: "✓";
+  margin-left: auto;
+  color: #b99692;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .contact-page .contact-hero {
+    min-height: 316px;
+    padding: 40px 16px;
+  }
+  .contact-page .contact-hero__title {
+    font-size: 40px;
+    letter-spacing: 5px;
+  }
+  .contact-page .contact-hero__line {
+    margin: 24px 0;
+  }
+  .contact-page .contact-hero__description {
+    max-width: 328px;
+    margin-bottom: 24px;
+    font-size: 14px;
+  }
+  .contact-page .contact-hero__links {
+    gap: 20px;
+  }
+  .contact-page .contact-hero__links a {
+    font-size: 0;
+  }
+  .contact-page .contact-hero__links a::first-letter {
+    font-size: 22px;
+  }
+  .contact-page .contact-form-section {
+    padding: 0;
+    background-color: #fae9e7;
+  }
+  .contact-page .contact-form {
+    max-width: 360px;
+    padding: 30px 16px 45px;
+  }
+  .contact-page .contact-form__tabs {
+    margin-bottom: 26px;
+  }
+  .contact-page .contact-form__tab {
+    padding: 0 10px 12px;
+    font-size: 24px;
+  }
+  .contact-page .contact-form__group {
+    margin-bottom: 28px;
+  }
+  .contact-page .contact-form__heading {
+    margin-bottom: 10px;
+    font-size: 24px;
+  }
+  .contact-page .contact-form__options {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .contact-page .contact-form__input {
+    min-height: 48px;
+  }
+  .contact-page .contact-form__textarea {
+    min-height: 160px;
+  }
+  .contact-page .contact-form__submit {
+    width: 100%;
+  }
+  .contact-page .contact-option {
+    min-height: 48px;
   }
 }
 /* ==========================
