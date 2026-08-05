@@ -16,12 +16,75 @@
   display: flex;
   gap: 30px;
   justify-content: center;
+  align-items: center;
 }
 
-.header__menu a:hover {
+.header__logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 126.19px;
+  height: 132px;
+}
+
+.header__toggle {
+  display: none;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.header__instagram a img {
+  width: 24px;
+  height: 24px;
+}
+
+.header__link:hover {
   border-bottom: 1.5px solid #725A58;
 }
 
+@media (max-width: 1024px) {
+  .header {
+    font-size: 16px;
+  }
+  .header__menu {
+    gap: 10px;
+  }
+  .header__logo img {
+    width: 100px;
+  }
+}
+@media (max-width: 768px) {
+  .header__container {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+  }
+  .header__nav--left {
+    display: none;
+  }
+  .header__item,
+  .header__divider {
+    display: none;
+  }
+  .header__nav--right {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .header__toggle {
+    display: block;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+  }
+  .header__logo {
+    justify-self: center;
+  }
+  .header__instagram a img {
+    width: 40px;
+    height: 40px;
+  }
+}
 .services-page {
   margin: 0;
   color: #725a58;
