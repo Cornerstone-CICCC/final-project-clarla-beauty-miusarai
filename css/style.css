@@ -204,6 +204,69 @@
   color: #191919;
 }
 
+.home-about__container {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  gap: 50px;
+}
+.home-about__icon {
+  width: 50px;
+  height: 40.63px;
+}
+.home-about__portrate {
+  display: block;
+  width: 306px;
+  height: 100%;
+}
+.home-about__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.home-about__title {
+  font-size: 48px;
+  font-weight: 400;
+}
+.home-about__about__description {
+  font-size: 18px;
+}
+.home-about__actions {
+  display: flex;
+  align-items: flex-start;
+  gap: 90px;
+}
+.home-about__button {
+  display: inline-block;
+  padding: 20px 30px;
+  border: 1px solid #725A58;
+  color: #725A58;
+  transition: 0.3s;
+  margin-top: 30px;
+}
+.home-about__button:hover {
+  color: #f8f6f4;
+  background-color: #725a58;
+}
+.home-about__brands-title {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #725A58;
+}
+.home-about__brands-title::before, .home-about__brands-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #A3A3A3;
+}
+.home-about__brands-logo {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
 .services-page {
   margin: 0;
   color: #725a58;

@@ -46,3 +46,86 @@
     }
 }
 
+// About------------------------
+.home-about{
+  
+  &__container{
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  gap: 50px;
+  }
+
+  &__icon{
+    width: 50px;
+    height: 40.63px;
+  }
+  &__portrate{
+    display: block;
+    width: 306px;
+    height: 100%;
+  }
+
+  // right
+  &__content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  &__title{
+    font-size: 48px;
+    font-weight: 400;
+  }
+
+  &__about__description{
+    font-size: 18px;
+  }
+
+  &__actions{
+    display: flex;
+    align-items: flex-start;
+    gap: 90px;
+  }
+
+  &__button{
+    display:inline-block;
+    padding:20px 30px;
+    border:1px solid $color-dark-brown;
+    color:$color-dark-brown;
+    transition:.3s;
+    margin-top: 30px;
+
+
+    &:hover{
+      color: #f8f6f4;
+      background-color: #725a58;
+    }
+  }
+
+  &__brands-title{
+    font-size: 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    color: $color-dark-brown;
+
+    &::before,
+    &::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background-color: $color-mid-grey;
+    }
+  }
+
+    
+  &__brands-logo{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+
+}
