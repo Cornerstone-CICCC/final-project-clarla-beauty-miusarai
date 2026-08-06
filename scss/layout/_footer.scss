@@ -1,6 +1,6 @@
 @use "../abstracts/variables" as *;
 .footer {
-  padding:  40px;
+  padding:  30px;
 }
 .footer__container{
   display: flex;
@@ -38,7 +38,7 @@
 }
 .footer__nav{
   width: 100%;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
 
 }
 .footer__menu{
@@ -62,4 +62,27 @@
   &:hover {
     border-bottom-color: $color-dark-brown;
   }
+}
+
+
+// responsive design-----------------
+
+// phone  768px
+@media (max-width: $tablet) {
+
+.footer__menu {
+  display: grid;
+
+  grid-template-rows: repeat(4, auto);
+
+  grid-auto-flow: column;
+  justify-content: center;
+  justify-items: center;
+
+  gap: 24px 100px;
+
+  padding: 20px 0;
+
+}
+
 }
