@@ -486,3 +486,137 @@
     }
   }
 }
+
+// Contact----------------------------------------
+.home-contact {
+
+  padding: 120px 0;
+
+  &__container{
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  &__heading{
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  &__title{
+    font-size: 80px;
+    font-weight: 400;
+    color: $color-dark-brown;
+    margin-bottom: 24px;
+  }
+
+  &__description{
+    max-width: 520px;
+    margin: 0 auto;
+    font-size: 18px;
+  }
+
+  &__form{
+    background: $color-light-pink;
+    padding: 60px;
+  }
+
+  &__tabs{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-bottom: 50px;
+  }
+
+  &__tab{
+    background: none;
+    border: none;
+    border-bottom: 1px solid $color-mid-grey;
+    padding: 20px;
+    font-size: 30px;
+    color: $color-mid-grey;
+    cursor: pointer;
+
+    &--active{
+      color: $color-dark-brown;
+      border-bottom: 1px solid $color-dark-brown;
+    }
+  }
+
+  &__group{
+    margin-bottom: 36px;
+  }
+
+  &__label{
+    display:block;
+    margin-bottom:16px;
+    font-size:32px;
+    color:$color-dark-brown;
+  }
+
+  &__row{
+    display:flex;
+    gap:30px;
+
+    > *{
+      flex:1;
+    }
+  }
+
+  &__options{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+  }
+
+  &__option{
+    position:relative;
+    cursor:pointer;
+
+    input{
+      display:none;
+    }
+
+    span{
+      display:block;
+      padding:14px;
+      background:white;
+      border:1px solid transparent;
+    }
+
+    input:checked + span{
+      border-color:$color-dark-pink;
+    }
+  }
+
+  &__input{
+    width:100%;
+    padding:14px;
+    border:1px solid #d8c2bf;
+    background:white;
+    font-size:16px;
+  }
+
+  &__checkbox,
+  &__radio{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:12px;
+    font-size:14px;
+  }
+
+  &__button{
+    display:block;
+    margin:40px auto 0;
+    padding:20px 40px;
+    border:1px solid $color-dark-brown;
+    background:none;
+    color:$color-dark-brown;
+    transition:.3s;
+
+    &:hover{
+      background:$color-dark-pink;
+      color:white;
+      border-color:$color-dark-pink;
+    }
+  }
+}
