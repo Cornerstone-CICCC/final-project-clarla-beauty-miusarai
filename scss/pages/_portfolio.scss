@@ -1,0 +1,146 @@
+@use "../abstracts/variables" as *;
+
+// Portfolio ----------------------------------------
+.work {
+  padding: 120px 0;
+  color: $color-dark-brown;
+
+  &__container-header {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  &__title {
+    font-size: 80px;
+    font-weight: 400;
+    margin-bottom: 30px;
+  }
+
+  &__description {
+    font-size: 18px;
+    line-height: 150%;
+    max-width: 700px;
+    margin: 0 auto 60px;
+  }
+
+  // Tabs ------------------------------------
+  
+    &__pink-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    background-color: $color-light-pink;
+    padding: 60px;
+    margin: 0 auto;
+    text-align: center;
+    
+  
+    }
+  &__tabs {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 60px;
+  }
+
+  &__tab {
+    background: none;
+    border: none;
+    color: $color-mid-grey;
+    font-size: 32px;
+    cursor: pointer;
+    transition: .3s;
+    padding-bottom: 10px;
+
+    &:hover {
+      color: $color-dark-brown;
+    }
+
+    &--active {
+      color: $color-dark-brown;
+      border-bottom: 2px solid $color-dark-brown;
+    }
+  }
+
+  // Gallery ------------------------------------
+  &__gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 70px;
+    max-width: 1100px;
+  }
+
+  &__item {
+    overflow: hidden;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: .3s;
+    }
+
+    &:hover img {
+      filter: brightness(80%);
+      transform: scale(1.02);
+    }
+  }
+
+  // Button ------------------------------------
+  &__button {
+    display: inline-block;
+    padding: 20px 30px;
+    border: 1px solid $color-dark-brown;
+    color: $color-dark-brown;
+    transition: .3s;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $color-dark-pink;
+      color: #fff;
+      border-color: $color-dark-pink;
+    }
+  }
+}
+
+// Responsive ------------------------------------
+@media (max-width: $tablet) {
+
+  .work {
+
+    padding: 80px 20px;
+
+    &__title {
+      font-size: 48px;
+    }
+
+    &__description {
+      font-size: 16px;
+      margin-bottom: 40px;
+    }
+
+    &__tabs {
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    &__tab {
+      font-size: 24px;
+    }
+
+    &__gallery {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    &__button {
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+}
