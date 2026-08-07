@@ -127,3 +127,113 @@ document.addEventListener("DOMContentLoaded", () => {
     dateInput.disabled = false;
   });
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const filterButtons = document.querySelectorAll(
+    ".beauty-gallery__filter"
+  );
+  const viewMoreButton = document.querySelector(
+    ".beauty-gallery__more"
+  );
+  const beautyCards = Array.from(
+    document.querySelectorAll(".beauty-video-card")
+  );
+
+  if (
+    filterButtons.length === 0 ||
+    !viewMoreButton ||
+    beautyCards.length === 0
+  ) {
+    return;
+  }
+
+  const cardCategories = [
+    "hair",
+    "hair",
+    "eyes",
+    "eyes",
+    "base",
+    "lips",
+    "base",
+    "eyes",
+    "eyes",
+    "base",
+    "eyes",
+    "base"
+  ];
+
+  const visibleLimit = 6;
+  let activeFilter = "all";
+  let showingAllCards = false;
+
+  beautyCards.forEach((card, index) => {
+    card.dataset.category = cardCategories[index];
+  });
+
+  function updateGallery() {
+    const matchingCards = beautyCards.filter((card) => {
+      return (
+        activeFilter === "all" ||
+        card.dataset.category === activeFilter
+      );
+    });
+
+    let matchingIndex = 0;
+
+    beautyCards.forEach((card) => {
+      const matchesFilter =
+        activeFilter === "all" ||
+        card.dataset.category === activeFilter;
+
+      if (!matchesFilter) {
+        card.hidden = true;
+        return;
+      }
+
+      card.hidden =
+        !showingAllCards && matchingIndex >= visibleLimit;
+
+      matchingIndex += 1;
+    });
+
+    const hasMoreCards = matchingCards.length > visibleLimit;
+
+    viewMoreButton.hidden = !hasMoreCards;
+    viewMoreButton.textContent = showingAllCards
+      ? "View Less"
+      : "View More";
+
+    viewMoreButton.setAttribute(
+      "aria-expanded",
+      String(showingAllCards)
+    );
+  }
+
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      activeFilter = button.textContent
+        .trim()
+        .replace("#", "")
+        .toLowerCase();
+
+      showingAllCards = false;
+
+      filterButtons.forEach((filterButton) => {
+        filterButton.classList.remove(
+          "beauty-gallery__filter--active"
+        );
+      });
+
+      button.classList.add("beauty-gallery__filter--active");
+
+      updateGallery();
+    });
+  });
+
+  viewMoreButton.addEventListener("click", () => {
+    showingAllCards = !showingAllCards;
+    updateGallery();
+  });
+
+  updateGallery();
+});
