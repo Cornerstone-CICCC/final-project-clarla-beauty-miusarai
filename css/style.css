@@ -267,6 +267,88 @@
   margin-top: 50px;
 }
 
+.home-work {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 50px;
+  color: #725A58;
+  background-color: #FAE9E7;
+  padding: 120px 0;
+}
+.home-work p {
+  font-size: 18px;
+}
+.home-work__title {
+  font-size: 80px;
+  font-weight: 400;
+}
+.home-work__button {
+  display: inline-block;
+  padding: 20px 30px;
+  border: 1px solid #725A58;
+  color: #725A58;
+  transition: 0.3s;
+  margin-top: 30px;
+}
+.home-work__button:hover {
+  color: #f8f6f4;
+  background-color: #725a58;
+}
+.home-work__gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.home-work__image {
+  width: 340px;
+  height: 434px;
+  overflow: hidden;
+}
+.home-work__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.home-work__testimonial {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 30px;
+  padding: 20px;
+}
+.home-work__quote {
+  width: 32px;
+  align-self: center;
+}
+.home-work__review {
+  font-size: 32px;
+  font-weight: 400;
+}
+.home-work__navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+.home-work__arrow {
+  border: none;
+  width: 10px;
+  height: 18px;
+  color: #725A58;
+  font-size: 20px;
+  background: none;
+}
+.home-work__line {
+  width: 200px;
+  height: 1px;
+  background-color: #E3B6B1;
+  margin: 24px auto;
+}
+
 .services-page {
   margin: 0;
   color: #725a58;
