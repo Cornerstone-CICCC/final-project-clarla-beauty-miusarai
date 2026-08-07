@@ -717,11 +717,12 @@
   border-bottom: 2px solid #725A58;
 }
 .work__gallery {
+  display: none;
+}
+.work__gallery--active {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
-  margin-bottom: 70px;
-  max-width: 1100px;
 }
 .work__item {
   overflow: hidden;
