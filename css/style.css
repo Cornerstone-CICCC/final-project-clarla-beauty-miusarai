@@ -512,6 +512,47 @@
   height: auto;
 }
 
+.home-tips {
+  padding-bottom: 120px;
+}
+.home-tips__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+.home-tips__title {
+  font-size: 64px;
+  font-weight: 400;
+  color: #725A58;
+}
+.home-tips__gallery {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+.home-tips__image {
+  display: block;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: filter 0.3s ease;
+}
+.home-tips__image:hover {
+  filter: brightness(75%);
+}
+.home-tips__button {
+  display: inline-block;
+  padding: 20px 30px;
+  border: 1px solid #725A58;
+  color: #725A58;
+  transition: 0.3s;
+}
+.home-tips__button:hover {
+  background: #B99692;
+  color: #fff;
+  border: none;
+}
+
 .services-page {
   margin: 0;
   color: #725a58;
