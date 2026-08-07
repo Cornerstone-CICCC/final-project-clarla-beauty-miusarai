@@ -1,5 +1,9 @@
 @use "../abstracts/variables" as *;
 
+main{
+  padding: 0;
+  margin: 0;
+}
 .hero{
     height:80vh;
 
@@ -21,11 +25,18 @@
     color:white;
 }
 
-.hero__title{
-  font-family: $font-whiteflower;
-  font-size: 100px;
-  font-weight: 5;
+.hero__content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
+// .hero__title{
+//   font-family: $font-whiteflower;
+//   font-size: 100px;
+//   font-weight: 5;
+// }
 
 .hero__subtitle{
   font-size: 18px;
@@ -46,6 +57,33 @@
     }
 }
 
+// ==========================================
+// Responsive -Hero
+// ==========================================
+@media (max-width: 768px) {
+
+  // Hero ---------------------
+  .hero {
+    height: 70vh;
+
+    img{
+      width: 300px;
+    }
+
+    &__title {
+      font-size: 72px;
+    }
+
+    &__subtitle {
+      font-size: 16px;
+      padding: 0 24px;
+    }
+
+    &__button {
+      padding: 16px 24px;
+    }
+  }
+}
 // About------------------------
 .home-about{
   
@@ -124,6 +162,63 @@
     display: flex;
     justify-content: center;
     margin-top: 50px;
+    margin-bottom: 50px;
+  }
+}
+
+// ==========================================
+// Responsive about
+// ==========================================
+@media (max-width: 768px) {
+
+  // About ---------------------
+  .home-about {
+
+    &__container {
+      flex-direction: column;
+      align-items: center;
+      padding: 60px 24px;
+      gap: 40px;
+    }
+
+    &__portrait {
+      width: 100%;
+      max-width: 340px;
+    }
+
+    &__card{
+      order:2
+    }
+
+    &__content {
+      text-align: center;
+      align-items: center;
+      order: 1;
+    }
+
+    &__title {
+      font-size: 36px;
+    }
+
+    &__actions {
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    &__button{
+      order: 2;
+      margin-top: 0px;
+    }
+
+    &__signature{
+      order: 1;
+    }
+
+    &__brands-logo img {
+      width: 100%;
+      max-width: 500px;
+    }
   }
 }
 
@@ -230,6 +325,37 @@
     margin: 24px auto;
   }
 }
+// ==========================================
+// Responsive my work
+// ==========================================
+@media (max-width: 768px) {
+
+  .home-work {
+
+    padding: 80px 24px;
+
+    &__title {
+      font-size: 48px;
+    }
+
+    &__gallery {
+      flex-wrap: wrap;
+      gap: 16px;
+
+      img {
+        width: calc(50% - 8px);
+      }
+    }
+
+    &__review {
+      font-size: 24px;
+    }
+
+    &__navigation {
+      gap: 24px;
+    }
+  }
+}
 
 //  service--------------------------------------------------
 .home-service{
@@ -309,6 +435,51 @@
     width: 387.31px;
     height: 100%;
   }
+}
+// ==========================================
+// Responsive Service
+// ==========================================
+@media (max-width: 768px) {
+
+  .home-service {
+
+    padding: 80px 24px;
+
+    &__title {
+      font-size: 48px;
+    }
+
+    &__gallery {
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    &__card img {
+      width: 300px;
+      max-width: 360px;
+    }
+
+    &__label {
+      font-size: 48px;
+    }
+
+    &__card--featured {
+      width: auto;
+    }
+
+    &__card:first-child {
+      order: 2; // Party
+    }
+
+    &__card--featured {
+      order: 1; // Wedding
+    }
+
+    &__card:last-child {
+      order: 3; // Photoshoot
+    }
+  }
+
 }
 
 // classes----------------
@@ -437,7 +608,73 @@
       height: auto;
     }
   }
+
+  &__arrow-text {
+    display: none;
+  }
 }
+
+// ==========================================
+// Responsive classes
+// ==========================================
+@media (max-width: 768px) {
+
+  // Class ---------------------
+  .home-class {
+
+    padding: 80px 0px;
+
+    &__box {
+      padding: 40px 24px;
+    }
+
+    &__title {
+      font-size: 48px;
+    }
+
+    &__container {
+      flex-direction: column;
+      gap: 50px;
+    }
+
+    &__text-header{
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+
+    &__image img {
+      width: 100%;
+    }
+
+    &__item{
+      flex-direction:column;
+      align-items:center;
+      text-align:center;
+      gap:16px;
+      margin-bottom:48px;
+  }
+    &__arrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+    &__arrow-text {
+    display: inline;
+    font-size: 20px;
+  }
+
+    &__button {
+    align-self: center;
+    margin-top: 20px;
+    }
+  }
+}
+
+
+
 // Beauty Tips----------------------------------------
 .home-tips {
   padding-bottom: 120px;
@@ -459,6 +696,7 @@
     display: flex;
     justify-content: center;
     gap: 32px;
+    overflow: hidden;
   }
 
   &__image {
@@ -487,7 +725,35 @@
     }
   }
 }
+// ==========================================
+// Responsive
+// ==========================================
+@media (max-width: 768px) {
 
+  // Beauty Tips ---------------------
+  .home-tips {
+
+    h2{
+      font-size: 32px;
+    }
+
+    &__image {
+      width: 100%;
+      max-width: 100%;
+    }
+      &__image--1 {
+      order: 3;
+    }
+
+    &__image--2 {
+      order: 1;
+    }
+
+    &__image--3 {
+      order: 2;
+    }
+  }
+}
 // Contact----------------------------------------
 .home-contact {
 
@@ -618,6 +884,44 @@
       background:$color-dark-pink;
       color:white;
       border-color:$color-dark-pink;
+    }
+
+
+  }
+}
+
+
+// ==========================================
+// Responsive
+// ==========================================
+@media (max-width: 768px) {
+
+  .home-contact {
+
+    padding: 80px 0;
+
+    &__title {
+      font-size: 48px;
+    }
+
+    &__form {
+      padding: 32px 24px;
+    }
+
+    &__row {
+      flex-direction: column;
+    }
+
+    &__options {
+      grid-template-columns: 1fr;
+    }
+
+    &__label {
+      font-size: 24px;
+    }
+
+    &__tabs {
+      grid-template-columns: 1fr 1fr;
     }
   }
 }

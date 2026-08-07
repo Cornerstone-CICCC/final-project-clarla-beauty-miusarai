@@ -91,7 +91,8 @@
       <section class="hero">
         <div class="hero__overlay">
           <div class="hero__content">
-            <h1 class="hero__title">Carla Beauty</h1>
+            <!-- <h1 class="hero__title">Carla Beauty</h1> -->
+            <img src="assets/images/home/Carla Beauty.png" alt="">
 
             <p class="hero__subtitle">
               Vancouver's go-to makeup and hairstyle, with a Brazilian twist
@@ -152,7 +153,14 @@
             <span>Our Brands</span>
           </div>
           <div class="home-about__brands-logo">
-            <img src="assets/logos/brand_logos.png" alt="logos" />
+            <picture>
+              <source
+                media="(max-width: 768px)"
+                srcset="assets/images/home/brands_mobile.png"
+              />
+
+              <img src="assets/logos/brand_logos.png" alt="Carla Beauty" />
+            </picture>
           </div>
         </div>
       </section>
@@ -280,6 +288,7 @@
                 </div>
 
                 <a class="home-class__arrow" href="academy-detail.html">
+                  <span class="home-class__arrow-text">View Class</span>
                   <img src="assets/icons/arrow-front.svg" alt="Next" />
                 </a>
               </div>
@@ -309,6 +318,7 @@
                   class="home-class__arrow"
                   href="academy-workshop-detail.html"
                 >
+                  <span class="home-class__arrow-text">View Class</span>
                   <img src="assets/icons/arrow-front.svg" alt="Next" />
                 </a>
               </div>
@@ -339,6 +349,7 @@
                   class="home-class__arrow"
                   href="academy-beginner-detail.html"
                 >
+                  <span class="home-class__arrow-text">View Class</span>
                   <img src="assets/icons/arrow-front.svg" alt="Next" />
                 </a>
               </div>
@@ -364,19 +375,19 @@
 
           <div class="home-tips__gallery">
             <img
-              class="home-tips__image"
+              class="home-tips__image home-tips__image--1"
               src="assets/images/home/video1.png"
               alt="Beauty Tip 1"
             />
 
             <img
-              class="home-tips__image"
+              class="home-tips__image home-tips__image--2"
               src="assets/images/home/video2.png"
               alt="Beauty Tip 2"
             />
 
             <img
-              class="home-tips__image"
+              class="home-tips__image home-tips__image--3"
               src="assets/images/home/video3.png"
               alt="Beauty Tip 3"
             />
@@ -401,56 +412,105 @@
             </p>
           </div>
 
-          <form class="home-contact__form">
+          <form id="contact-form" class="home-contact__form">
             <!-- Tabs -->
             <div class="home-contact__tabs">
               <button
+                id="services-tab"
                 type="button"
                 class="home-contact__tab home-contact__tab--active"
               >
                 Services
               </button>
 
-              <button type="button" class="home-contact__tab">Classes</button>
+              <button id="classes-tab" type="button" class="home-contact__tab">
+                Classes
+              </button>
             </div>
 
-            <!-- Event Type -->
-            <div class="home-contact__group">
-              <label class="home-contact__label">Event Type</label>
+            <!-- ===================== -->
+            <!-- Services -->
+            <!-- ===================== -->
+            <div id="services-options">
+              <div class="home-contact__group">
+                <label class="home-contact__label">Event Type</label>
 
-              <div class="home-contact__options">
-                <label class="home-contact__option">
-                  <input type="radio" name="event" checked />
-                  <span>Wedding</span>
-                </label>
+                <div class="home-contact__options">
+                  <label class="home-contact__option">
+                    <input
+                      type="radio"
+                      name="booking"
+                      value="Wedding"
+                      checked
+                    />
+                    <span>Wedding</span>
+                  </label>
 
-                <label class="home-contact__option">
-                  <input type="radio" name="event" />
-                  <span>Party</span>
-                </label>
+                  <label class="home-contact__option">
+                    <input type="radio" name="booking" value="Party" />
+                    <span>Party</span>
+                  </label>
 
-                <label class="home-contact__option">
-                  <input type="radio" name="event" />
-                  <span>Photoshoot</span>
-                </label>
+                  <label class="home-contact__option">
+                    <input type="radio" name="booking" value="Photoshoot" />
+                    <span>Photoshoot</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===================== -->
+            <!-- Classes -->
+            <!-- ===================== -->
+            <div id="classes-options" hidden>
+              <div class="home-contact__group">
+                <label class="home-contact__label">Class</label>
+
+                <div class="home-contact__options">
+                  <label class="home-contact__option">
+                    <input
+                      type="radio"
+                      name="booking"
+                      value="1-on-1 Master Class"
+                      checked
+                    />
+                    <span>1-on-1 Master Class</span>
+                  </label>
+
+                  <label class="home-contact__option">
+                    <input type="radio" name="booking" value="Group Class" />
+                    <span>Group Class</span>
+                  </label>
+
+                  <label class="home-contact__option">
+                    <input type="radio" name="booking" value="Self Makeup" />
+                    <span>Self Makeup</span>
+                  </label>
+                </div>
               </div>
             </div>
 
             <!-- Date / Time -->
             <div class="home-contact__row">
               <div class="home-contact__group">
-                <label class="home-contact__label">Event Date</label>
+                <label class="home-contact__label" for="booking-date">
+                  Event Date
+                </label>
 
-                <input class="home-contact__input" type="date" />
+                <input
+                  id="booking-date"
+                  class="home-contact__input"
+                  type="date"
+                />
 
                 <label class="home-contact__checkbox">
-                  <input type="checkbox" />
+                  <input id="any-date" type="checkbox" />
                   <span>Not decided</span>
                 </label>
               </div>
 
               <div class="home-contact__group">
-                <label class="home-contact__label">Event Time</label>
+                <label class="home-contact__label"> Event Time </label>
 
                 <select class="home-contact__input">
                   <option>Full day</option>
@@ -468,7 +528,7 @@
 
             <!-- Name -->
             <div class="home-contact__group">
-              <label class="home-contact__label">Name</label>
+              <label class="home-contact__label"> Name </label>
 
               <input
                 class="home-contact__input"
@@ -479,36 +539,37 @@
 
             <!-- Contact -->
             <div class="home-contact__group">
-              <label class="home-contact__label">Contact</label>
+              <label class="home-contact__label"> Contact </label>
 
               <label class="home-contact__radio">
-                <input type="radio" name="contact" checked />
+                <input type="radio" name="contactMethod" value="Call" checked />
                 <span>Call</span>
               </label>
 
               <input
+                id="phone"
                 class="home-contact__input"
                 type="tel"
                 placeholder="+1 Your mobile number"
               />
 
               <label class="home-contact__radio">
-                <input type="radio" name="contact" />
+                <input type="radio" name="contactMethod" value="WhatsApp" />
                 <span>WhatsApp</span>
               </label>
 
               <label class="home-contact__radio">
-                <input type="radio" name="contact" />
+                <input type="radio" name="contactMethod" value="SMS" />
                 <span>SMS</span>
               </label>
 
               <label class="home-contact__radio">
-                <input type="radio" name="contact" />
+                <input type="radio" name="contactMethod" value="Email" />
                 <span>Email</span>
               </label>
             </div>
 
-            <button class="home-contact__button">Next</button>
+            <button type="button" class="home-contact__button">Next</button>
           </form>
         </div>
       </section>
@@ -573,5 +634,6 @@
         <p class="footer__copyright">Copyright 2024, Carla Beauty</p>
       </div>
     </footer>
+    <script src="js/home.js"></script>
   </body>
 </html>
