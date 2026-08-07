@@ -1,0 +1,623 @@
+@use "../abstracts/variables" as *;
+
+.hero{
+    height:80vh;
+
+    background-image:url("../../assets/images/home/hero_section.png");
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+}
+.hero__overlay{
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.15);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+    color:white;
+}
+
+.hero__title{
+  font-family: $font-whiteflower;
+  font-size: 100px;
+  font-weight: 5;
+}
+
+.hero__subtitle{
+  font-size: 18px;
+  margin-bottom:30px;
+}
+
+.hero__button{
+
+    display:inline-block;
+    padding:20px 30px;
+    border:1px solid white;
+    color:white;
+    transition:.3s;
+
+    &:hover{
+        background:white;
+        color:$color-black;
+    }
+}
+
+// About------------------------
+.home-about{
+  
+  &__container{
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  gap: 50px;
+  }
+
+  &__icon{
+    width: 50px;
+    height: 40.63px;
+  }
+  &__portrait{
+    display: block;
+    width: 306px;
+    height: 100%;
+  }
+
+  // right
+  &__content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  &__title{
+    font-size: 48px;
+    font-weight: 400;
+  }
+
+  &__description{
+    font-size: 18px;
+  }
+
+  &__actions{
+    display: flex;
+    align-items: flex-start;
+    gap: 90px;
+  }
+
+  &__button{
+    display:inline-block;
+    padding:20px 30px;
+    border:1px solid $color-dark-brown;
+    color:$color-dark-brown;
+    transition:.3s;
+    margin-top: 30px;
+
+
+    &:hover{
+      color: #f8f6f4;
+      background-color: #725a58;
+    }
+  }
+
+  &__brands-title{
+    font-size: 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    color: $color-dark-brown;
+
+    &::before,
+    &::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background-color: $color-mid-grey;
+    }
+  }
+    
+  &__brands-logo{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+}
+
+// My Work----------------------------------------
+
+.home-work{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align:center;  
+    gap: 50px;
+    color:$color-dark-brown;
+    background-color: $color-light-pink;
+    padding: 120px 0;
+
+  p{
+    font-size: 18px;
+  }
+
+  &__title{
+    font-size: 80px;
+    font-weight: 400;
+  }
+
+  &__button{
+  display:inline-block;
+  padding:20px 30px;
+  border:1px solid $color-dark-brown;
+  color:$color-dark-brown;
+  transition:.3s;
+  margin-top: 30px;
+
+
+  &:hover{
+    color: #f8f6f4;
+    background-color: #725a58;
+  }
+}
+
+
+  &__gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  &__image {
+    width: 340px;
+    height: 434px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  
+  &__testimonial{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align:center; 
+    gap: 30px;
+    padding: 20px;
+
+}
+&__quote{
+  width: 32px;
+  align-self: center;  
+}
+
+&__review{
+  font-size: 32px;
+  font-weight: 400;
+}
+
+&__navigation{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:60px;
+}
+
+&__arrow{
+  border: none;
+  width: 10px;
+  height: 18px;
+  color:$color-dark-brown;
+  font-size: 20px;
+  background: none;
+}
+
+  &__line{
+    width: 200px; // Figmaに合わせて調整
+    height: 1px;
+    background-color: $color-pink;
+
+    margin: 24px auto;
+  }
+}
+
+//  service--------------------------------------------------
+.home-service{
+ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align:center;  
+    gap: 50px;
+    color:$color-dark-brown;
+    padding: 120px 0;
+
+  p{
+    font-size: 18px;
+  }
+
+  &__title{
+    font-size: 80px;
+    font-weight: 400;
+    line-height: 130%;
+    letter-spacing: 0.13em;
+  }
+  
+  &__line{
+    width: 200px; // Figmaに合わせて調整
+    height: 1px;
+    background-color: $color-pink;
+
+    margin: 24px auto;
+  }
+
+  &__button{
+  display:inline-block;
+  padding:20px 30px;
+  border:1px solid $color-dark-brown;
+  color:$color-dark-brown;
+  transition:.3s;
+  margin-top: 30px;
+
+
+
+    &:hover{
+      color: #f8f6f4;
+      background-color: $color-dark-pink;
+        border:none;
+    }
+  }
+
+
+  &__gallery{
+    margin-top: 50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+  }
+
+  &__card{
+    position:relative;
+
+    img{
+      display:block;
+    }
+  }
+
+  &__label{
+    position:absolute;
+    left:-25px;
+    bottom:20px;
+
+    font-size:64px;
+    color:$color-pink;
+  }
+
+  &__card--featured{
+    // transform:translateY(-40px);
+    width: 387.31px;
+    height: 100%;
+  }
+}
+
+// classes----------------
+// Home Class----------------------------------------
+.home-class {
+  padding: 120px 40px;
+  color: $color-dark-brown;
+
+  h3{
+    font-size: 48px;
+  }
+
+  p{
+    font-size: 18px;
+    color: black;
+  }
+
+  &__box{
+    background-color: $color-light-pink;
+    padding: 60px 60px;
+  }
+
+  &__title {
+    text-align: center;
+    font-size: 80px;
+    font-weight: 400;
+    margin-bottom: 80px;
+    letter-spacing: 0.1em;
+  }
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+  }
+
+  // Left Side
+  &__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+    padding: 30px;
+
+    
+  transition: background-color .3s;
+
+  &:hover {
+    background-color: rgba(255, 191, 182, 0.178)
+  }
+  }
+
+  &__info {
+    display: flex;
+    gap: 20px;
+  }
+
+  &__icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  &__text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__text-header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__item-title {
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  &__item-description {
+    font-size: 18px;
+    line-height: 150%;
+  }
+
+  &__arrow {
+    border: none;
+    background: none;
+    color: $color-dark-brown;
+    font-size: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      color: $color-dark-pink;
+    }
+  }
+
+  &__button {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 20px 30px;
+    border: 1px solid $color-dark-brown;
+    color: $color-dark-brown;
+    transition: 0.3s;
+    margin-top: 20px;
+
+    &:hover {
+      background: $color-dark-pink;
+      color: #fff;
+      border: none;
+    }
+  }
+
+  // Right Side
+  &__image {
+    img {
+      display: block;
+      width: 400px;
+      height: auto;
+    }
+  }
+}
+// Beauty Tips----------------------------------------
+.home-tips {
+  padding-bottom: 120px;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+
+  &__title {
+    font-size: 64px;
+    font-weight: 400;
+    color: $color-dark-brown;
+  }
+
+  &__gallery {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  &__image {
+    display: block;
+    border-radius: 20px;
+    cursor: pointer;
+
+    transition: filter .3s ease;
+
+    &:hover {
+      filter: brightness(75%);
+    }
+  }
+
+  &__button {
+    display: inline-block;
+    padding: 20px 30px;
+    border: 1px solid $color-dark-brown;
+    color: $color-dark-brown;
+    transition: .3s;
+
+    &:hover {
+      background: $color-dark-pink;
+      color: #fff;
+      border: none;
+    }
+  }
+}
+
+// Contact----------------------------------------
+.home-contact {
+
+  padding: 120px 0;
+
+  &__container{
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  &__heading{
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  &__title{
+    font-size: 80px;
+    font-weight: 400;
+    color: $color-dark-brown;
+    margin-bottom: 24px;
+  }
+
+  &__description{
+    max-width: 520px;
+    margin: 0 auto;
+    font-size: 18px;
+  }
+
+  &__form{
+    background: $color-light-pink;
+    padding: 60px;
+  }
+
+  &__tabs{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-bottom: 50px;
+  }
+
+  &__tab{
+    background: none;
+    border: none;
+    border-bottom: 1px solid $color-mid-grey;
+    padding: 20px;
+    font-size: 30px;
+    color: $color-mid-grey;
+    cursor: pointer;
+
+    &--active{
+      color: $color-dark-brown;
+      border-bottom: 1px solid $color-dark-brown;
+    }
+  }
+
+  &__group{
+    margin-bottom: 36px;
+  }
+
+  &__label{
+    display:block;
+    margin-bottom:16px;
+    font-size:32px;
+    color:$color-dark-brown;
+  }
+
+  &__row{
+    display:flex;
+    gap:30px;
+
+    > *{
+      flex:1;
+    }
+  }
+
+  &__options{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+  }
+
+  &__option{
+    position:relative;
+    cursor:pointer;
+
+    input{
+      display:none;
+    }
+
+    span{
+      display:block;
+      padding:14px;
+      background:white;
+      border:1px solid transparent;
+    }
+
+    input:checked + span{
+      border-color:$color-dark-pink;
+    }
+  }
+
+  &__input{
+    width:100%;
+    padding:14px;
+    border:1px solid #d8c2bf;
+    background:white;
+    font-size:16px;
+  }
+
+  &__checkbox,
+  &__radio{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:12px;
+    font-size:14px;
+  }
+
+  &__button{
+    display:block;
+    margin:40px auto 0;
+    padding:20px 40px;
+    border:1px solid $color-dark-brown;
+    background:none;
+    color:$color-dark-brown;
+    transition:.3s;
+
+    &:hover{
+      background:$color-dark-pink;
+      color:white;
+      border-color:$color-dark-pink;
+    }
+  }
+}
