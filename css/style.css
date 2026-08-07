@@ -730,7 +730,7 @@
 .work__item img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 300px;
   transition: 0.3s;
 }
 .work__item:hover img {
@@ -744,6 +744,7 @@
   color: #725A58;
   transition: 0.3s;
   cursor: pointer;
+  margin-top: 60px;
 }
 .work__button:hover {
   background-color: #B99692;
