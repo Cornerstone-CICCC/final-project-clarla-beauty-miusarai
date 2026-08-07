@@ -214,7 +214,7 @@
   width: 50px;
   height: 40.63px;
 }
-.home-about__portrate {
+.home-about__portrait {
   display: block;
   width: 306px;
   height: 100%;
@@ -228,7 +228,7 @@
   font-size: 48px;
   font-weight: 400;
 }
-.home-about__about__description {
+.home-about__description {
   font-size: 18px;
 }
 .home-about__actions {
@@ -365,7 +365,7 @@
   font-size: 80px;
   font-weight: 400;
   line-height: 130%;
-  letter-spacing: 13%;
+  letter-spacing: 0.13em;
 }
 .home-service__line {
   width: 200px;
