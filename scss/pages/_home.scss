@@ -308,6 +308,132 @@
     width: 387.31px;
     height: 100%;
   }
+}
 
+// classes----------------
+// Home Class----------------------------------------
+.home-class {
+  padding: 120px 40px;
+  color: $color-dark-brown;
 
+  h3{
+    font-size: 48px;
+  }
+
+  p{
+    font-size: 18px;
+    color: black;
+  }
+
+  &__box{
+    background-color: $color-light-pink;
+    padding: 60px 60px;
+  }
+
+  &__title {
+    text-align: center;
+    font-size: 80px;
+    font-weight: 400;
+    margin-bottom: 80px;
+    letter-spacing: 0.1em;
+  }
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+  }
+
+  // Left Side
+  &__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+    padding: 30px;
+
+    
+  transition: background-color .3s;
+
+  &:hover {
+    background-color: rgba(255, 191, 182, 0.178)
+  }
+  }
+
+  &__info {
+    display: flex;
+    gap: 20px;
+  }
+
+  &__icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  &__text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__text-header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__item-title {
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  &__item-description {
+    font-size: 18px;
+    line-height: 150%;
+  }
+
+  &__arrow {
+    border: none;
+    background: none;
+    color: $color-dark-brown;
+    font-size: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      color: $color-dark-pink;
+    }
+  }
+
+  &__button {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 20px 30px;
+    border: 1px solid $color-dark-brown;
+    color: $color-dark-brown;
+    transition: 0.3s;
+    margin-top: 20px;
+
+    &:hover {
+      background: $color-dark-pink;
+      color: #fff;
+      border: none;
+    }
+  }
+
+  // Right Side
+  &__image {
+    img {
+      display: block;
+      width: 400px;
+      height: auto;
+    }
+  }
 }
