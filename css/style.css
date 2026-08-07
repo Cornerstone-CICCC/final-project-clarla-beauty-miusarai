@@ -349,6 +349,68 @@
   margin: 24px auto;
 }
 
+.home-service {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 50px;
+  color: #725A58;
+  padding: 120px 0;
+}
+.home-service p {
+  font-size: 18px;
+}
+.home-service__title {
+  font-size: 80px;
+  font-weight: 400;
+  line-height: 130%;
+  letter-spacing: 13%;
+}
+.home-service__line {
+  width: 200px;
+  height: 1px;
+  background-color: #E3B6B1;
+  margin: 24px auto;
+}
+.home-service__button {
+  display: inline-block;
+  padding: 20px 30px;
+  border: 1px solid #725A58;
+  color: #725A58;
+  transition: 0.3s;
+  margin-top: 30px;
+}
+.home-service__button:hover {
+  color: #f8f6f4;
+  background-color: #B99692;
+  border: none;
+}
+.home-service__gallery {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+.home-service__card {
+  position: relative;
+}
+.home-service__card img {
+  display: block;
+}
+.home-service__label {
+  position: absolute;
+  left: -25px;
+  bottom: 20px;
+  font-size: 64px;
+  color: #E3B6B1;
+}
+.home-service__card--featured {
+  width: 387.31px;
+  height: 100%;
+}
+
 .services-page {
   margin: 0;
   color: #725a58;

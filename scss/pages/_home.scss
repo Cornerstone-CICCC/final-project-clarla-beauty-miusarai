@@ -229,8 +229,85 @@
 
     margin: 24px auto;
   }
-    
+}
 
+//  service--------------------------------------------------
+.home-service{
+ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align:center;  
+    gap: 50px;
+    color:$color-dark-brown;
+    padding: 120px 0;
+
+  p{
+    font-size: 18px;
+  }
+
+  &__title{
+    font-size: 80px;
+    font-weight: 400;
+    line-height: 130%;
+    letter-spacing: 13%;
+  }
+  
+  &__line{
+    width: 200px; // Figmaに合わせて調整
+    height: 1px;
+    background-color: $color-pink;
+
+    margin: 24px auto;
+  }
+
+  &__button{
+  display:inline-block;
+  padding:20px 30px;
+  border:1px solid $color-dark-brown;
+  color:$color-dark-brown;
+  transition:.3s;
+  margin-top: 30px;
+
+
+  &:hover{
+    color: #f8f6f4;
+    background-color: $color-dark-pink;
+      border:none;
+  }
+}
+
+
+  &__gallery{
+    margin-top: 50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+  }
+
+  &__card{
+    position:relative;
+
+    img{
+      display:block;
+    }
+  }
+
+  &__label{
+    position:absolute;
+    left:-25px;
+    bottom:20px;
+
+    font-size:64px;
+    color:$color-pink;
+  }
+
+  &__card--featured{
+    // transform:translateY(-40px);
+    width: 387.31px;
+    height: 100%;
+  }
 
 
 }
